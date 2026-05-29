@@ -70,7 +70,7 @@ Indian Premier League is one of the most data-rich cricket tournaments in the wo
 - **Matches:** 1,218 matches across 18 seasons (2008–2026)
 - **Deliveries:** 2,89,673 individual ball records
 - **Coverage:** 2008 to 2026
-
+https://www.kaggle.com/datasets/akshatchawda/iplytics-ipl-cricket-analytics-dataset2008-2026
 ---
 
 ## 🚀 How to Run This Project
